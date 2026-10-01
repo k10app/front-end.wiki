@@ -1,1 +1,1 @@
-Welcome to the front-end wiki!
+Something bad
